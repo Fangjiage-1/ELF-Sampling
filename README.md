@@ -14,7 +14,7 @@
 [Results](#results) ·
 [Installation](#install) · 
 [Quick Start](#quick-start) ·
-[Reproduction](#reproducing-the-main-comparisons) ·
+[Reproduction](#reproducing-the-main-comparisons) · 
 [Code Map](#code-map)
 
 </div>
